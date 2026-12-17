@@ -25,4 +25,4 @@ A controlled \(4\times4\) Latin Square experimental study analyzing the impact o
 
 ## Deliverables
 - `Footwear_and_Running_Performance_MilesReynolds.pdf`: Complete academic report and analysis writeup.
-- `*.Rmd`: Reproducible R Markdown analysis pipeline.
+- `Footwear_and_Running_Performance_Code.Rmd`: Reproducible R Markdown analysis pipeline.
